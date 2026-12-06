@@ -23,4 +23,4 @@ streamlit run app.py
 ```
 
 ## Опублікована версія
-[Посилання буде додано після публікації у Streamlit Community Cloud]
+[https://maksymets-repair-tracker.streamlit.app](https://maksymets-repair-tracker.streamlit.app)
