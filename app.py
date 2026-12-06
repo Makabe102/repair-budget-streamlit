@@ -136,7 +136,7 @@ def page_add():
     rooms = db.list_rooms()
     room_map = {r["name"]: r["id"] for r in rooms}
 
-    with st.form("add_purchase_form", clear_on_submit=True):
+    with st.form("add_purchase_form", clear_on_submit=False):
         title = st.text_input("Назва матеріалу або роботи", placeholder="наприклад, Ґрунтовка глибокого проникнення")
         c1, c2, c3 = st.columns(3)
         with c1:
